@@ -1,0 +1,11 @@
+{
+  "name": "jawad-ahmed-react-assignment-4",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "typescript": "5.8.3"
+  }
+}
